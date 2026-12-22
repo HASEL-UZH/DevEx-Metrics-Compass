@@ -33,6 +33,10 @@ If you use the Compass or the dataset in your own work, please cite the article.
 
 </details>
 
+## Data attribution
+
+Where we use publication data from the Semantic Scholar API, credit goes to [Semantic Scholar](https://www.semanticscholar.org).
+
 ## License
 
 This repository is licensed in two parts:
