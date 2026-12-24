@@ -421,30 +421,32 @@ function buildTooltipContent(metricData, excludeId = null) {
         AImetricTagText = "💰 AI Cost";
     }
 
-    let companyUsedByHtml = 'no mentions';
-    if (Array.isArray(metricData.company) && metricData.company.length > 0) {
-        companyUsedByHtml = [...metricData.company].filter(s => s.url).sort((a, b) => a.name.localeCompare(b.name)).map(source => {
-            const logoHtml = typeof getEntityBadgeContent === 'function'
-                ? getEntityBadgeContent('company', source.name, 12)
-                : '';
-            const inner = `${logoHtml}${source.name}`;
-            if (source.url && source.url !== '') {
-                return `<span class="source-chip"><a href="${source.url}" target="_blank" rel="noopener noreferrer">${inner}</a></span>`;
-            }
-            return `<span class="source-chip">${inner}</span>`;
-        }).join('');
-    }
+    // One pop-up row per source type. The 'Research' column of the dataset also holds
+    // company and vendor frameworks, so its sources are sorted into rows by source_type.
+    // A source without a type stays in the Research row.
+    const byName = (a, b) => a.name.localeCompare(b.name);
+    const sourceChips = chips => chips.length > 0 ? chips.sort(byName).map(c => c.html).join('') : 'no mentions';
+    const sourceChip = (source, badge) => ({
+        name: source.name,
+        html: `<span class="source-chip">${badge}<a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.name}</a></span>`
+    });
+    const documentBadge = `<span class="entity-badge" aria-hidden="true">📄</span>`;
+    const researchSources = (Array.isArray(metricData.research) ? metricData.research : []).filter(s => s.url);
+    const documentChips = isInRow => researchSources.filter(isInRow).map(s => sourceChip(s, documentBadge));
 
-    let researchUsedByHtml = 'no mentions';
-    if (Array.isArray(metricData.research) && metricData.research.length > 0) {
-        researchUsedByHtml = [...metricData.research].filter(s => s.url).sort((a, b) => a.name.localeCompare(b.name)).map(source => {
-            const badge = `<span class="entity-badge" aria-hidden="true">📄</span>`;
-            if (source.url && source.url !== '') {
-                return `<span class="source-chip">${badge}<a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.name}</a></span>`;
-            }
-            return `<span class="source-chip">${badge}${source.name}</span>`;
-        }).join('');
-    }
+    const companyChips = (Array.isArray(metricData.company) ? metricData.company : []).filter(s => s.url).map(source => {
+        const logoHtml = typeof getEntityBadgeContent === 'function'
+            ? getEntityBadgeContent('company', source.name, 12)
+            : '';
+        return {
+            name: source.name,
+            html: `<span class="source-chip"><a href="${source.url}" target="_blank" rel="noopener noreferrer">${logoHtml}${source.name}</a></span>`
+        };
+    });
+
+    let companyUsedByHtml = sourceChips([...companyChips, ...documentChips(s => s.source_type === 'Company')]);
+    let researchUsedByHtml = sourceChips(documentChips(s => s.source_type !== 'Company' && s.source_type !== 'Vendor'));
+    const vendorChips = documentChips(s => s.source_type === 'Vendor');
 
     // Light-gray "report missing" chips appended to each source list — invite users to
     // flag a company or publication/framework we don't have for this metric.
@@ -491,6 +493,7 @@ function buildTooltipContent(metricData, excludeId = null) {
         <div class="metric-detail"><strong>Number of mentions:</strong> ${metricValue}</div>
         <div class="metric-detail" data-source-context="detail" data-source-type="company" data-metric-id="${metricId}"><strong>Companies:</strong> ${companyUsedByHtml}</div>
         <div class="metric-detail" data-source-context="detail" data-source-type="research" data-metric-id="${metricId}"><strong>Research:</strong> ${researchUsedByHtml}</div>
+        ${vendorChips.length > 0 ? `<div class="metric-detail" data-source-context="detail" data-source-type="vendor" data-metric-id="${metricId}"><strong>Vendors:</strong> ${sourceChips(vendorChips)}</div>` : ''}
         <hr>
         <div class="metric-detail">
             <strong>Tags:</strong>

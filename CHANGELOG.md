@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 — Sources now say whether they come from research, a company, or a vendor
+
+- The framework dropdowns in Step 1 and in the Step 2 comparison are grouped by source type, and the metric pop-up has a new "Vendors" row next to Companies and Research. Company frameworks such as Microsoft EngThrive move to the Companies row. Vendor frameworks such as DX Core 4 used to look the same as peer-reviewed ones such as SPACE. The type is deliberately not shown anywhere else, to keep the charts and cards readable.
+- `dataset/parser.py`: reads the new `source_type` column (column E of the "urls" sheet) into `source_ids.json` and warns about missing or unknown values. A source without a type is kept and shown without one.
+
 ## 2026-09-10 — The phone gate is a signpost instead of a dead end
 
 - Below 768px the Compass hid itself behind `#mobile-gate` and offered exactly one way out, the paper link. Everything else — the metric library, About, contact — was unreachable, so a phone visitor's only real options were the paper or the back button. The library pages under `/library/` carry the same metric content (definitions, sources, frameworks, companies) and already read fine on a phone, which makes them the obvious mobile fallback.

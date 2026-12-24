@@ -7,6 +7,9 @@ metrics_excel = "DevEx_Metrics.xlsx"
 sheet_with_metrics = "metrics"
 sheet_with_sources = "urls"
 
+# allowed values of the 'source_type' column in the sources sheet
+SOURCE_TYPES = ["Research", "Company", "Vendor"]
+
 # import sheet with metrics from file
 df = pd.read_excel(metrics_excel, sheet_name=sheet_with_metrics, engine="openpyxl")
 df = df.loc[:, ~df.columns.str.contains('^Unnamed')]  # drop phantom columns from Excel
@@ -115,6 +118,12 @@ df = df.loc[:, ~df.columns.str.contains('^Unnamed')]
 # Fill company_size with 'N/A' before dropna so rows without it are not dropped
 if 'company_size' in df.columns:
     df['company_size'] = df['company_size'].fillna('N/A')
+# source_type is optional too: a source without one is kept and simply shown without a type
+if 'source_type' in df.columns:
+    df['source_type'] = df['source_type'].fillna('').astype(str).str.strip()
+    for idx, series in df.iterrows():
+        if series['source_type'] not in SOURCE_TYPES:
+            print(f"Warning: source {series['ref_number']} has no valid source_type: '{series['source_type']}'")
 df = df.dropna()
 
 # convert ref_number to string type
@@ -128,7 +137,8 @@ for idx, series in df.iterrows():
         "ref_number": series["ref_number"],
         "ref_name": series["ref_name"],
         "ref_link": series["ref_link"],
-        "company_size": series["company_size"] if "company_size" in df.columns else "N/A"
+        "company_size": series["company_size"] if "company_size" in df.columns else "N/A",
+        "source_type": series["source_type"] if "source_type" in df.columns else ""
     })
 
 # create json file for source ids and urls

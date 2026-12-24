@@ -112,12 +112,16 @@ function populateValueDropdown(selectEl, type, currentValue) {
     selectEl.style.display = '';
     const options = getOptionsForDimension(type);
     selectEl.innerHTML = '<option value="all">Select...</option>';
-    options.forEach(opt => {
-        const o = document.createElement('option');
-        o.value = opt.value;
-        o.textContent = opt.label;
-        selectEl.appendChild(o);
-    });
+    if (type === 'framework') {
+        appendGroupedFrameworkOptions(selectEl, options);
+    } else {
+        options.forEach(opt => {
+            const o = document.createElement('option');
+            o.value = opt.value;
+            o.textContent = opt.label;
+            selectEl.appendChild(o);
+        });
+    }
     selectEl.value = currentValue !== 'all' && options.some(o => o.value === currentValue)
         ? currentValue : 'all';
 }

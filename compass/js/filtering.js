@@ -59,7 +59,8 @@ function transformSources(sourceString, type) {
             return {
                 name: sourceInfo ? sourceInfo.ref_name : id,
                 url: sourceInfo ? sourceInfo.ref_link : null,
-                company_size: sourceInfo ? (sourceInfo.company_size || 'N/A') : 'N/A'
+                company_size: sourceInfo ? (sourceInfo.company_size || 'N/A') : 'N/A',
+                source_type: sourceInfo ? (sourceInfo.source_type || '') : ''
             };
         });
     }
@@ -198,12 +199,14 @@ function populateFrameworkDropdown(frameworks, selectedFramework) {
     const dropdown = document.getElementById('research-dropdown');
     dropdown.innerHTML = '';
 
-    frameworks.forEach(framework => {
-        const option = document.createElement('option');
-        option.value = framework;
-        option.textContent = framework === 'all' ? 'No research framework selected' : framework.replace(/\s*Framework\s*$/i, '');
-        dropdown.appendChild(option);
-    });
+    const noneOption = document.createElement('option');
+    noneOption.value = 'all';
+    noneOption.textContent = 'No research framework selected';
+    dropdown.appendChild(noneOption);
+
+    appendGroupedFrameworkOptions(dropdown, frameworks
+        .filter(framework => framework !== 'all')
+        .map(framework => ({ value: framework, label: framework.replace(/\s*Framework\s*$/i, '') })));
 
     // Sentinel entry: selecting it opens the report overlay instead of filtering (see listener).
     const reportOption = document.createElement('option');
