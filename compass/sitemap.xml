@@ -2,234 +2,730 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://devexcompass.com/</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/index.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/developer-satisfaction-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
-  </url>
-  <url>
-    <loc>https://devexcompass.com/library/change-failure-rate-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/throughput-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/change-failure-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/produced-code-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/adoption-rate-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/deployment-frequency-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/cycle-time-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/dau-wau-mau-for-ai-tools-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
-  </url>
-  <url>
-    <loc>https://devexcompass.com/library/diff-authoring-time-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
-  </url>
-  <url>
-    <loc>https://devexcompass.com/library/mean-time-to-recover-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/custom-quality-metric-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/diff-authoring-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/ease-of-delivery-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/perceived-productivity-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/mean-time-to-recover-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/change-lead-time-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/task-completion-rate-metric.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/focus-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/pull-request-cycle-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-time-savings-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/code-reviewer-response-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/pull-request-size-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/time-spent-in-code-review-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/time-to-nth-pull-request-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-spend-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/developer-friction-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/speed-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/time-spent-coding-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/velocity-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/cognitive-load-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/percentage-of-time-spent-on-new-capabilities-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/service-uptime-percentage-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/technical-debt-ratio-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/time-to-market-for-new-features-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-suggestion-acceptance-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/complexity-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/engineer-engagement-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/local-build-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/number-of-escaped-bugs-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/number-of-interruptions-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/test-coverage-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-assisted-pr-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-written-code-share-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/burnout-risk-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ci-build-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/code-churn-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/code-rework-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/deployment-success-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/time-loss-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/branch-lifetime-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/change-confidence-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ci-pipeline-failure-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/code-reviews-per-developer-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/experiment-velocity-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/failed-deployment-recovery-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/impact-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/inner-outer-loop-time-spent-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/line-coverage-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/number-of-handoffs-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/perceived-rate-of-delivery-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/pickup-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/post-submission-edit-ratio-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/quality-of-documentation-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/release-frequency-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ci-cd-health-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/communication-network-density-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/customer-satisfaction-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/dependency-update-automation-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/design-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/developer-experience-index-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/discoverability-of-documentation-and-expertise-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/error-rates-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/experience-of-new-members-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/number-of-customer-reported-defects-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/number-of-defects-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/number-of-deployments-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/operational-activity-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/quality-of-code-reviews-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/time-for-onboarding-new-hires-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/tool-sentiment-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/value-added-time-vs-wait-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-context-health-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-review-comment-resolution-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/bad-developer-days-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/capacity-accuracy-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ci-determinism-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/cognitive-debt-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/contribution-volume-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/deployments-per-developer-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/design-docs-per-developer-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/diff-risk-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/employee-retention-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/feedback-latency-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ideal-vs-actual-workweek-gap-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/number-of-deploys-per-service-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/operational-health-and-security-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/planning-accuracy-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/psychological-safety-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/r-d-as-percentage-of-revenue-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/service-readiness-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-leverage-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-power-users-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-product-adoption-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ai-session-yield-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/application-startup-duration-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/bug-fixing-contribution-percentage-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/business-objective-advancement-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/career-development-opportunities-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/code-ownership-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/cost-per-function-point-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/cost-savings-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/defect-resolution-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/degree-of-self-sufficiency-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/deployment-rework-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/developer-thriving-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/ease-of-code-review-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/initiative-progress-and-roi-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/linting-duration-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/number-of-unused-ai-licenses-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/perceived-software-quality-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/regrettable-attrition-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/reliability-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/response-time-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/revenue-growth-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/revenue-per-engineer-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/review-capacity-ratio-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/talent-capability-score-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/tasks-assigned-to-ai-agents-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/team-collaboration-effectiveness-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/test-failure-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/test-runner-duration-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/upskilling-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/velocity-index-benchmark-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/zero-touch-pr-rate-metric.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/apex-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/dora-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/dx-core-4-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/devex-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/eebo-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/github-essp-framework-metrics.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/linkedin-dph-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/mckinsey-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/microsoft-engthrive-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/space-framework-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/uplift-framework-span-framework-metrics.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/microsoft-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/google-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/atlassian-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/github-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/lloyds-banking-group-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/glassdoor-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/uber-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/lattice-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/spotify-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/toast-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/dropbox-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/grammarly-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/peloton-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/adyen-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/booking-com-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/ebay-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/goodrx-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/linkedin-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/monzo-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/amazon-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/circleci-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/meta-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/postman-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/stripe-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/webflow-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/xero-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/cargurus-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/vanguard-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/amplitude-devex-metrics.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/chime-devex-metrics.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/okta-devex-metrics.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://devexcompass.com/library/slack-devex-metrics.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/google-vs-microsoft-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/space-vs-dora-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/space-vs-dx-core-4-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/space-vs-microsoft-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://devexcompass.com/library/dora-vs-google-devex-metrics.html</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

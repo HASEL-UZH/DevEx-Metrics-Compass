@@ -3,9 +3,11 @@ window.LIBRARY_MAP = {
   "companies": {
     "Adyen": "adyen-devex-metrics",
     "Amazon": "amazon-devex-metrics",
+    "Amplitude": "amplitude-devex-metrics",
     "Atlassian": "atlassian-devex-metrics",
     "Booking.com": "booking-com-devex-metrics",
     "CarGurus": "cargurus-devex-metrics",
+    "Chime": "chime-devex-metrics",
     "CircleCI": "circleci-devex-metrics",
     "Dropbox": "dropbox-devex-metrics",
     "GitHub": "github-devex-metrics",
@@ -19,8 +21,10 @@ window.LIBRARY_MAP = {
     "Meta": "meta-devex-metrics",
     "Microsoft": "microsoft-devex-metrics",
     "Monzo": "monzo-devex-metrics",
+    "Okta": "okta-devex-metrics",
     "Peloton": "peloton-devex-metrics",
     "Postman": "postman-devex-metrics",
+    "Slack": "slack-devex-metrics",
     "Spotify": "spotify-devex-metrics",
     "Stripe": "stripe-devex-metrics",
     "Toast": "toast-devex-metrics",
@@ -36,27 +40,293 @@ window.LIBRARY_MAP = {
     "DX Core 4 Framework": "dx-core-4-framework-metrics",
     "DevEx Framework": "devex-framework-metrics",
     "EEBO Framework": "eebo-framework-metrics",
+    "GitHub ESSP Framework": "github-essp-framework-metrics",
     "LinkedIn DPH Framework": "linkedin-dph-framework-metrics",
     "McKinsey Framework": "mckinsey-framework-metrics",
     "Microsoft EngThrive Framework": "microsoft-engthrive-framework-metrics",
-    "SPACE Framework": "space-framework-metrics"
+    "SPACE Framework": "space-framework-metrics",
+    "UPLIFT Framework (Span)": "uplift-framework-span-framework-metrics"
   },
   "metrics": {
+    "10": {
+      "name": "Burnout Risk Score",
+      "slug": "burnout-risk-score-metric"
+    },
+    "100": {
+      "name": "Revenue per Engineer",
+      "slug": "revenue-per-engineer-metric"
+    },
+    "102": {
+      "name": "Dependency Update Automation Rate",
+      "slug": "dependency-update-automation-rate-metric"
+    },
+    "104": {
+      "name": "Tool Sentiment Score",
+      "slug": "tool-sentiment-score-metric"
+    },
+    "107": {
+      "name": "Speed",
+      "slug": "speed-metric"
+    },
+    "108": {
+      "name": "Velocity",
+      "slug": "velocity-metric"
+    },
+    "109": {
+      "name": "Service Uptime Percentage",
+      "slug": "service-uptime-percentage-metric"
+    },
+    "11": {
+      "name": "Business Objective Advancement",
+      "slug": "business-objective-advancement-metric"
+    },
+    "112": {
+      "name": "Talent Capability Score",
+      "slug": "talent-capability-score-metric"
+    },
+    "113": {
+      "name": "Upskilling Rate",
+      "slug": "upskilling-rate-metric"
+    },
     "114": {
       "name": "Task Completion Rate",
       "slug": "task-completion-rate-metric"
+    },
+    "115": {
+      "name": "Team Collaboration Effectiveness",
+      "slug": "team-collaboration-effectiveness-metric"
+    },
+    "116": {
+      "name": "Technical Debt Ratio",
+      "slug": "technical-debt-ratio-metric"
+    },
+    "117": {
+      "name": "Test Coverage",
+      "slug": "test-coverage-metric"
+    },
+    "118": {
+      "name": "Test Runner Duration",
+      "slug": "test-runner-duration-metric"
     },
     "12": {
       "name": "Change Failure Rate",
       "slug": "change-failure-rate-metric"
     },
+    "120": {
+      "name": "Value-Added Time vs. Wait Time",
+      "slug": "value-added-time-vs-wait-time-metric"
+    },
+    "121": {
+      "name": "Time Spent in Code Review",
+      "slug": "time-spent-in-code-review-metric"
+    },
+    "122": {
+      "name": "Time to Market for New Features",
+      "slug": "time-to-market-for-new-features-metric"
+    },
+    "124": {
+      "name": "Time to Nth Pull Request",
+      "slug": "time-to-nth-pull-request-metric"
+    },
+    "126": {
+      "name": "Deployments per Developer",
+      "slug": "deployments-per-developer-metric"
+    },
+    "127": {
+      "name": "Code Reviews per Developer",
+      "slug": "code-reviews-per-developer-metric"
+    },
+    "128": {
+      "name": "Design Docs per Developer",
+      "slug": "design-docs-per-developer-metric"
+    },
     "129": {
       "name": "Throughput",
       "slug": "throughput-metric"
     },
+    "13": {
+      "name": "CI Determinism",
+      "slug": "ci-determinism-metric"
+    },
+    "130": {
+      "name": "Time Loss",
+      "slug": "time-loss-metric"
+    },
+    "133": {
+      "name": "Defect Resolution Time",
+      "slug": "defect-resolution-time-metric"
+    },
+    "134": {
+      "name": "Bug Fixing Contribution Percentage",
+      "slug": "bug-fixing-contribution-percentage-metric"
+    },
+    "135": {
+      "name": "Career Development Opportunities",
+      "slug": "career-development-opportunities-metric"
+    },
+    "137": {
+      "name": "Complexity",
+      "slug": "complexity-metric"
+    },
+    "138": {
+      "name": "Cost per Function Point",
+      "slug": "cost-per-function-point-metric"
+    },
+    "139": {
+      "name": "Test Failure Rate",
+      "slug": "test-failure-rate-metric"
+    },
+    "14": {
+      "name": "CI Pipeline Failure Rate",
+      "slug": "ci-pipeline-failure-rate-metric"
+    },
     "140": {
       "name": "DAU/WAU/MAU for AI tools",
       "slug": "dau-wau-mau-for-ai-tools-metric"
+    },
+    "141": {
+      "name": "AI-Assisted PR Rate",
+      "slug": "ai-assisted-pr-rate-metric"
+    },
+    "142": {
+      "name": "AI-Written Code Share",
+      "slug": "ai-written-code-share-metric"
+    },
+    "143": {
+      "name": "AI Suggestion Acceptance Rate",
+      "slug": "ai-suggestion-acceptance-rate-metric"
+    },
+    "144": {
+      "name": "AI Power Users",
+      "slug": "ai-power-users-metric"
+    },
+    "145": {
+      "name": "Number of Unused AI Licenses",
+      "slug": "number-of-unused-ai-licenses-metric"
+    },
+    "146": {
+      "name": "AI Spend",
+      "slug": "ai-spend-metric"
+    },
+    "147": {
+      "name": "AI Product Adoption Rate",
+      "slug": "ai-product-adoption-rate-metric"
+    },
+    "148": {
+      "name": "AI Time Savings",
+      "slug": "ai-time-savings-metric"
+    },
+    "149": {
+      "name": "Change Confidence Score",
+      "slug": "change-confidence-score-metric"
+    },
+    "15": {
+      "name": "CI Build Time",
+      "slug": "ci-build-time-metric"
+    },
+    "150": {
+      "name": "Developer Friction Score",
+      "slug": "developer-friction-score-metric"
+    },
+    "151": {
+      "name": "Tasks assigned to AI agents",
+      "slug": "tasks-assigned-to-ai-agents-metric"
+    },
+    "152": {
+      "name": "Degree of Self-sufficiency",
+      "slug": "degree-of-self-sufficiency-metric"
+    },
+    "153": {
+      "name": "Code Ownership",
+      "slug": "code-ownership-metric"
+    },
+    "154": {
+      "name": "Ease of Code Review",
+      "slug": "ease-of-code-review-metric"
+    },
+    "155": {
+      "name": "Developer Experience Index",
+      "slug": "developer-experience-index-metric"
+    },
+    "156": {
+      "name": "Diff Risk Score",
+      "slug": "diff-risk-score-metric"
+    },
+    "157": {
+      "name": "Time spent Coding",
+      "slug": "time-spent-coding-metric"
+    },
+    "158": {
+      "name": "Deployment Rework Rate",
+      "slug": "deployment-rework-rate-metric"
+    },
+    "159": {
+      "name": "Pickup time",
+      "slug": "pickup-time-metric"
+    },
+    "16": {
+      "name": "Code Churn",
+      "slug": "code-churn-metric"
+    },
+    "160": {
+      "name": "Planning accuracy",
+      "slug": "planning-accuracy-metric"
+    },
+    "161": {
+      "name": "Capacity accuracy",
+      "slug": "capacity-accuracy-metric"
+    },
+    "162": {
+      "name": "Bad Developer Days",
+      "slug": "bad-developer-days-metric"
+    },
+    "163": {
+      "name": "Cognitive Debt",
+      "slug": "cognitive-debt-metric"
+    },
+    "164": {
+      "name": "AI Context Health",
+      "slug": "ai-context-health-metric"
+    },
+    "165": {
+      "name": "Ideal vs. Actual Workweek Gap",
+      "slug": "ideal-vs-actual-workweek-gap-metric"
+    },
+    "166": {
+      "name": "AI Review Comment Resolution Rate",
+      "slug": "ai-review-comment-resolution-rate-metric"
+    },
+    "167": {
+      "name": "Developer Thriving Score",
+      "slug": "developer-thriving-score-metric"
+    },
+    "168": {
+      "name": "AI Leverage",
+      "slug": "ai-leverage-metric"
+    },
+    "169": {
+      "name": "Psychological Safety Score",
+      "slug": "psychological-safety-score-metric"
+    },
+    "17": {
+      "name": "Code Reviewer Response Time",
+      "slug": "code-reviewer-response-time-metric"
+    },
+    "170": {
+      "name": "Zero-Touch PR Rate",
+      "slug": "zero-touch-pr-rate-metric"
+    },
+    "171": {
+      "name": "AI Session Yield",
+      "slug": "ai-session-yield-metric"
+    },
+    "172": {
+      "name": "Review Capacity Ratio",
+      "slug": "review-capacity-ratio-metric"
+    },
+    "18": {
+      "name": "Code Rework Rate",
+      "slug": "code-rework-rate-metric"
     },
     "19": {
       "name": "Produced Code",
@@ -66,37 +336,245 @@ window.LIBRARY_MAP = {
       "name": "Adoption Rate",
       "slug": "adoption-rate-metric"
     },
+    "20": {
+      "name": "Cognitive Load Score",
+      "slug": "cognitive-load-score-metric"
+    },
+    "22": {
+      "name": "CI/CD Health Score",
+      "slug": "ci-cd-health-score-metric"
+    },
+    "23": {
+      "name": "Contribution Volume",
+      "slug": "contribution-volume-metric"
+    },
+    "24": {
+      "name": "Cost Savings",
+      "slug": "cost-savings-metric"
+    },
+    "25": {
+      "name": "Customer Satisfaction Score",
+      "slug": "customer-satisfaction-score-metric"
+    },
+    "26": {
+      "name": "Number of Customer-Reported Defects",
+      "slug": "number-of-customer-reported-defects-metric"
+    },
     "27": {
       "name": "Cycle Time",
       "slug": "cycle-time-metric"
+    },
+    "29": {
+      "name": "Number of Defects",
+      "slug": "number-of-defects-metric"
     },
     "30": {
       "name": "Deployment Frequency",
       "slug": "deployment-frequency-metric"
     },
+    "31": {
+      "name": "Deployment Success Rate",
+      "slug": "deployment-success-rate-metric"
+    },
+    "32": {
+      "name": "Number of Deploys per Service",
+      "slug": "number-of-deploys-per-service-metric"
+    },
+    "33": {
+      "name": "Design",
+      "slug": "design-metric"
+    },
+    "34": {
+      "name": "Local Build Time",
+      "slug": "local-build-time-metric"
+    },
     "36": {
       "name": "Developer Satisfaction",
       "slug": "developer-satisfaction-metric"
+    },
+    "37": {
+      "name": "Velocity Index Benchmark",
+      "slug": "velocity-index-benchmark-metric"
     },
     "38": {
       "name": "Diff Authoring Time",
       "slug": "diff-authoring-time-metric"
     },
+    "39": {
+      "name": "Discoverability of Documentation and Expertise",
+      "slug": "discoverability-of-documentation-and-expertise-metric"
+    },
+    "4": {
+      "name": "Application Startup Duration",
+      "slug": "application-startup-duration-metric"
+    },
     "40": {
       "name": "Ease of Delivery",
       "slug": "ease-of-delivery-metric"
+    },
+    "41": {
+      "name": "Engineer Engagement",
+      "slug": "engineer-engagement-metric"
+    },
+    "42": {
+      "name": "Error Rates",
+      "slug": "error-rates-metric"
+    },
+    "43": {
+      "name": "Experience of New Members",
+      "slug": "experience-of-new-members-metric"
+    },
+    "44": {
+      "name": "Experiment Velocity",
+      "slug": "experiment-velocity-metric"
+    },
+    "45": {
+      "name": "Failed Deployment Recovery Time",
+      "slug": "failed-deployment-recovery-time-metric"
+    },
+    "46": {
+      "name": "Feedback Latency",
+      "slug": "feedback-latency-metric"
+    },
+    "50": {
+      "name": "Focus Time",
+      "slug": "focus-time-metric"
+    },
+    "56": {
+      "name": "Impact",
+      "slug": "impact-metric"
+    },
+    "57": {
+      "name": "Initiative Progress and ROI",
+      "slug": "initiative-progress-and-roi-metric"
+    },
+    "58": {
+      "name": "Inner / Outer Loop Time Spent",
+      "slug": "inner-outer-loop-time-spent-metric"
+    },
+    "59": {
+      "name": "Number of Interruptions",
+      "slug": "number-of-interruptions-metric"
     },
     "62": {
       "name": "Change Lead Time",
       "slug": "change-lead-time-metric"
     },
+    "63": {
+      "name": "Line Coverage",
+      "slug": "line-coverage-metric"
+    },
+    "64": {
+      "name": "Linting Duration",
+      "slug": "linting-duration-metric"
+    },
     "65": {
       "name": "Mean Time to Recover",
       "slug": "mean-time-to-recover-metric"
     },
+    "67": {
+      "name": "Communication Network Density",
+      "slug": "communication-network-density-metric"
+    },
+    "69": {
+      "name": "Number of Deployments",
+      "slug": "number-of-deployments-metric"
+    },
+    "70": {
+      "name": "Number of Escaped Bugs",
+      "slug": "number-of-escaped-bugs-metric"
+    },
+    "71": {
+      "name": "Number of Handoffs",
+      "slug": "number-of-handoffs-metric"
+    },
+    "72": {
+      "name": "Time for Onboarding New Hires",
+      "slug": "time-for-onboarding-new-hires-metric"
+    },
+    "73": {
+      "name": "Operational Activity",
+      "slug": "operational-activity-metric"
+    },
+    "75": {
+      "name": "Service Readiness Score",
+      "slug": "service-readiness-score-metric"
+    },
+    "76": {
+      "name": "Operational Health and Security Score",
+      "slug": "operational-health-and-security-score-metric"
+    },
+    "78": {
+      "name": "Perceived Productivity",
+      "slug": "perceived-productivity-metric"
+    },
+    "79": {
+      "name": "Perceived Rate of Delivery",
+      "slug": "perceived-rate-of-delivery-metric"
+    },
+    "80": {
+      "name": "Perceived Software Quality",
+      "slug": "perceived-software-quality-metric"
+    },
+    "82": {
+      "name": "Regrettable Attrition Rate",
+      "slug": "regrettable-attrition-rate-metric"
+    },
+    "83": {
+      "name": "Percentage of Time Spent on New Capabilities",
+      "slug": "percentage-of-time-spent-on-new-capabilities-metric"
+    },
+    "87": {
+      "name": "Pull Request Cycle Time",
+      "slug": "pull-request-cycle-time-metric"
+    },
+    "88": {
+      "name": "Post-Submission Edit Ratio",
+      "slug": "post-submission-edit-ratio-metric"
+    },
+    "89": {
+      "name": "Pull Request Size",
+      "slug": "pull-request-size-metric"
+    },
+    "9": {
+      "name": "Branch Lifetime",
+      "slug": "branch-lifetime-metric"
+    },
     "90": {
       "name": "Custom Quality Metric",
       "slug": "custom-quality-metric-metric"
+    },
+    "91": {
+      "name": "Quality of Documentation",
+      "slug": "quality-of-documentation-metric"
+    },
+    "92": {
+      "name": "Quality of Code Reviews",
+      "slug": "quality-of-code-reviews-metric"
+    },
+    "93": {
+      "name": "R&D as Percentage of Revenue",
+      "slug": "r-d-as-percentage-of-revenue-metric"
+    },
+    "94": {
+      "name": "Release Frequency",
+      "slug": "release-frequency-metric"
+    },
+    "95": {
+      "name": "Reliability Score",
+      "slug": "reliability-score-metric"
+    },
+    "97": {
+      "name": "Response Time",
+      "slug": "response-time-metric"
+    },
+    "98": {
+      "name": "Employee Retention Rate",
+      "slug": "employee-retention-rate-metric"
+    },
+    "99": {
+      "name": "Revenue Growth Rate",
+      "slug": "revenue-growth-rate-metric"
     }
   }
 };

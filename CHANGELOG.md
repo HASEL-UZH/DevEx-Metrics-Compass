@@ -5,6 +5,12 @@
 - The framework dropdowns in Step 1 and in the Step 2 comparison are grouped by source type, and the metric pop-up has a new "Vendors" row next to Companies and Research. Company frameworks such as Microsoft EngThrive move to the Companies row. Vendor frameworks such as DX Core 4 used to look the same as peer-reviewed ones such as SPACE. The type is deliberately not shown anywhere else, to keep the charts and cards readable.
 - `dataset/parser.py`: reads the new `source_type` column (column E of the "urls" sheet) into `source_ids.json` and warns about missing or unknown values. A source without a type is kept and shown without one.
 
+## 2026-12-24 — A landing page for every metric
+
+- `dataset/generate_seo_pages.py` used to create a metric page only for the top 10% most-referenced metrics (15 pages), so the cutoff moved whenever other metrics gained mentions. It now creates a page for every metric (132 at the moment). The top-5% and top-10% pills stay as they are.
+- A metric page's "Related metrics" box now lists the metric's own related metrics from the dataset first, then fills up to eight links with the most-referenced metrics.
+- The library index keeps its "Most-referenced metrics (top 10%)" section and adds an alphabetical "All metrics" section. Framework, company and comparison pages, and the mobile gate's deep-link fallback, now link to every metric's own page instead of a deep link into the app.
+
 ## 2026-09-10 — The phone gate is a signpost instead of a dead end
 
 - Below 768px the Compass hid itself behind `#mobile-gate` and offered exactly one way out, the paper link. Everything else — the metric library, About, contact — was unreachable, so a phone visitor's only real options were the paper or the back button. The library pages under `/library/` carry the same metric content (definitions, sources, frameworks, companies) and already read fine on a phone, which makes them the obvious mobile fallback.

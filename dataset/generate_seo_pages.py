@@ -5,7 +5,7 @@ The Compass itself is a client-rendered single-page app: its metric data is
 fetched from data.json and rendered by JavaScript, so search engines see almost
 no metric content. This script reads the SAME data the app reads and emits
 static, crawlable HTML landing pages -- one per research framework, one per
-company above a threshold, one per top-10% (most-referenced) metric, plus a few
+company above a threshold, one per metric, plus a few
 curated comparison pages and an index. Each page holds real metric content for
 indexing (styled to match the Compass design language, with company icons and
 detail pills) and a call-to-action that opens the live app pre-filtered via its
@@ -40,12 +40,11 @@ BASE_URL = "https://devexcompass.com/"
 
 # Minimum metric count for a page to be generated (avoids thin-content pages).
 FRAMEWORK_MIN_METRICS = 3
-COMPANY_MIN_METRICS = 5
+COMPANY_MIN_METRICS = 4
 
 # Percentile tiers by mention count (mirrors the app's minMentions filter,
-# getMinMentionsThreshold in filtering.js). Metrics in the top 10% each get their
-# own landing page; the top-5%/10% tier is shown as a pill on every metric.
-TOP_PAGE_PERCENTILE = 10
+# getMinMentionsThreshold in filtering.js). Every metric gets its own landing
+# page; the top-5%/10% tier is shown as a pill on every metric.
 
 # Curated comparison pages -- the same presets the app offers on the Compare
 # step (compass/index.html .compare-preset-btn), minus the shortlist preset
@@ -588,7 +587,7 @@ def build_metric_page(metric, slug, sibling_links):
         slug=slug, page_type="metric", title=title, description=description, h1_html=h1_html,
         intro_html=intro_html, cta_href=cta_href, cta_label=cta_label,
         body_html=body, jsonld_html=jsonld, keywords=keywords,
-        related_html=related_block("Other most-referenced metrics", sibling_links),
+        related_html=related_block("Related metrics", sibling_links),
     )
     return page
 
@@ -661,15 +660,17 @@ def build_index_page(metric_entries, framework_entries, company_entries, compari
     def section(heading, entries):
         items = "\n".join(
             f'        <li><a href="{esc(slug)}.html">{badge}{esc(label)}</a></li>'
-            for slug, label, badge in entries)
+            for slug, label, badge, *_ in entries)
         return (f'    <section class="index-section">\n      <h2>{esc(heading)}</h2>\n'
                 f'      <ul>\n{items}\n      </ul>\n    </section>')
 
     body = "\n".join([
-        section("Most-referenced metrics (top 10%)", metric_entries),
+        section("Most-referenced metrics (top 10%)",
+                [e for e in metric_entries if e[3]]),
         section("By framework", framework_entries),
         section("By company", company_entries),
         section("Comparisons", comparison_entries),
+        section("All metrics", sorted(metric_entries, key=lambda e: e[1].lower())),
     ])
     title = f"DevEx Metric Collections | {SITE_NAME}"
     description = ("Browse curated collections of developer experience metrics: the most-"
@@ -873,12 +874,13 @@ def main():
 
     all_slugs = []
 
-    # Per-metric pages for the top 10% (most-referenced) metrics.
-    top_metrics = sorted([m for m in metrics if m["id"] in TOP10_IDS],
-                         key=lambda m: (-(m.get("value") or 0), m["name"].lower()))
+    # Per-metric pages for every metric, most-referenced first.
+    all_metrics = sorted(metrics, key=lambda m: (-(m.get("value") or 0), m["name"].lower()))
+    top_metrics = [m for m in all_metrics if m["id"] in TOP10_IDS]
+    by_id = {m["id"]: m for m in all_metrics}
     page_slugs = {}
     used = set()
-    for m in top_metrics:
+    for m in all_metrics:
         slug = slugify(m["name"]) + "-metric"
         while slug in used:
             slug = f'{slugify(m["name"])}-{m["id"]}-metric'
@@ -886,15 +888,32 @@ def main():
         page_slugs[m["id"]] = slug
 
     metric_entries = []
-    for m in top_metrics:
+    for m in all_metrics:
         slug = page_slugs[m["id"]]
-        siblings = [(page_slugs[o["id"]] + ".html", o["name"])
-                    for o in top_metrics if o["id"] != m["id"]][:8]
+        # Sidebar links: the metric's own related metrics first, then fill up
+        # with the most-referenced ones.
+        related_ids = []
+        raw = m.get("related_metrics") or ""
+        if raw.strip() and raw.strip() != "-":
+            for part in raw.split(";"):
+                part = part.strip()
+                if part.isdigit() and int(part) in by_id:
+                    related_ids.append(int(part))
+        sibling_ids = []
+        for oid in related_ids + [o["id"] for o in top_metrics]:
+            if oid != m["id"] and oid not in sibling_ids:
+                sibling_ids.append(oid)
+        siblings = [(page_slugs[oid] + ".html", by_id[oid]["name"]) for oid in sibling_ids[:8]]
         write_page(slug, build_metric_page(m, slug, siblings))
         all_slugs.append(slug)
-        badge = ('<span class="li-badge">🏆</span>' if m["id"] in TOP5_IDS
-                 else '<span class="li-badge">🏅</span>')
-        metric_entries.append((slug, m["name"], badge))
+        is_top = m["id"] in TOP10_IDS
+        if m["id"] in TOP5_IDS:
+            badge = '<span class="li-badge">🏆</span>'
+        elif is_top:
+            badge = '<span class="li-badge">🏅</span>'
+        else:
+            badge = ""
+        metric_entries.append((slug, m["name"], badge, is_top))
 
     # Frameworks
     eligible_frameworks = sorted(
@@ -950,7 +969,7 @@ def main():
     write_robots()
 
     print(f"Generated {len(all_slugs)} landing pages + index into {LIBRARY_DIR}")
-    print(f"  top-metric pages: {len(metric_entries)}  frameworks: {len(framework_entries)}  "
+    print(f"  metric pages: {len(metric_entries)}  frameworks: {len(framework_entries)}  "
           f"companies: {len(company_entries)}  comparisons: {len(comparison_entries)}")
     print("Wrote sitemap.xml and robots.txt to", COMPASS_DIR)
 

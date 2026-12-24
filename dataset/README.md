@@ -39,8 +39,8 @@
 ### **3. Regenerate the SEO landing pages**
 * After `parser.py`, run `python "generate_seo_pages.py"` to rebuild the static SEO landing
   pages from the updated data.
-* This regenerates `compass/library/` (one page per framework and company, one page for each
-  top-10% most-referenced metric, diff-style comparison pages matching the app's Compare
+* This regenerates `compass/library/` (one page per framework with at least 3 metrics and per
+  company with at least 4, one page for every metric, diff-style comparison pages matching the app's Compare
   presets, and an index) as well as `compass/sitemap.xml` and `compass/robots.txt`.
 * The script clears the previously generated `*.html` in `compass/library/` on each run, so
   renamed or removed pages don't linger.
