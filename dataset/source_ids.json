@@ -906,6 +906,12 @@
         "company_size": "N/A"
     },
     {
+        "ref_number": "522a",
+        "ref_name": "Microsoft",
+        "ref_link": "https://arxiv.org/pdf/2605.04259",
+        "company_size": "Enterprise"
+    },
+    {
         "ref_number": "523",
         "ref_name": "Brandebusemeyer (2026)",
         "ref_link": "https://dl.acm.org/doi/10.1145/3847122",
@@ -1017,6 +1023,54 @@
         "ref_number": "536",
         "ref_name": "Houck et al. (2026)",
         "ref_link": "https://doi.org/10.1145/3847288",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "537",
+        "ref_name": "UPLIFT Framework (Span)",
+        "ref_link": "https://www.span.app/blog/uplift",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "538",
+        "ref_name": "DX (2026a)",
+        "ref_link": "https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report/",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "539",
+        "ref_name": "DX (2026b)",
+        "ref_link": "https://getdx.com/blog/meet-the-ai-lifecycle-impact-report/",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "540",
+        "ref_name": "Liu and Mckinnon (2026)",
+        "ref_link": "https://doi.org/10.1145/3797488",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "540a",
+        "ref_name": "Okta",
+        "ref_link": "https://doi.org/10.1145/3797488",
+        "company_size": "Enterprise"
+    },
+    {
+        "ref_number": "541",
+        "ref_name": "Ribeiro et al. (2026a)",
+        "ref_link": "https://arxiv.org/abs/2608.16580",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "542",
+        "ref_name": "Ribeiro et al. (2026b)",
+        "ref_link": "https://arxiv.org/abs/2608.16596",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "543",
+        "ref_name": "Quotient (2026)",
+        "ref_link": "https://www.getquotient.com/ai-maturity-model",
         "company_size": "N/A"
     }
 ]
