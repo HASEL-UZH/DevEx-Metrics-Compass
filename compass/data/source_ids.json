@@ -934,5 +934,89 @@
         "ref_name": "Alakmeh (2026)",
         "ref_link": "https://dl.acm.org/doi/10.1145/3794763.3794804",
         "company_size": "N/A"
+    },
+    {
+        "ref_number": "526",
+        "ref_name": "Fu et al. (2026)",
+        "ref_link": "https://arxiv.org/abs/2611.33480",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "527",
+        "ref_name": "Kumar et al. (2025)",
+        "ref_link": "https://arxiv.org/abs/2502.15287",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "527a",
+        "ref_name": "Microsoft",
+        "ref_link": "https://arxiv.org/abs/2502.15287",
+        "company_size": "Enterprise"
+    },
+    {
+        "ref_number": "528",
+        "ref_name": "Cihan et al. (2024)",
+        "ref_link": "https://arxiv.org/abs/2412.18531",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "528a",
+        "ref_name": "Beko",
+        "ref_link": "https://arxiv.org/abs/2412.18531",
+        "company_size": "Large"
+    },
+    {
+        "ref_number": "529",
+        "ref_name": "Hicks et al. (2024)",
+        "ref_link": "https://doi.org/10.1109/MS.2024.3382957",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "530",
+        "ref_name": "Butler et al. (2024)",
+        "ref_link": "https://arxiv.org/abs/2410.18334",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "531",
+        "ref_name": "Storey et al. (2019)",
+        "ref_link": "https://doi.org/10.1109/TSE.2019.2944354",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "532",
+        "ref_name": "Shakeri Hossein Abad et al. (2018)",
+        "ref_link": "https://doi.org/10.29007/464w",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "532a",
+        "ref_name": "Arcurve",
+        "ref_link": "https://dl.acm.org/doi/10.1145/3210459.3210471",
+        "company_size": "Mid-size"
+    },
+    {
+        "ref_number": "533",
+        "ref_name": "GitHub ESSP Framework",
+        "ref_link": "https://github.com/resources/insights/engineering-system-success-playbook",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "534",
+        "ref_name": "Verwijs and Russo (2023)",
+        "ref_link": "https://doi.org/10.1109/tse.2023.3339881",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "535",
+        "ref_name": "Edmondson (1999)",
+        "ref_link": "https://doi.org/10.2307/2666999",
+        "company_size": "N/A"
+    },
+    {
+        "ref_number": "536",
+        "ref_name": "Houck et al. (2026)",
+        "ref_link": "https://doi.org/10.1145/3847288",
+        "company_size": "N/A"
     }
 ]
