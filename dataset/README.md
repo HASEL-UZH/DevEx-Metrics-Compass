@@ -19,9 +19,14 @@
     * Enter the display name (**column B**). Use the exact spelling if the source name is already listed.
     * Select the company size in **column C**.
     * Enter the source URL (**column D**).
+    * Select the source type in **column E** (`source_type`):
+      * `Research`: scientific papers and research-based frameworks (e.g. SPACE, DORA).
+      * `Company`: an organization that reports what it measures itself (e.g. Google, Microsoft EngThrive).
+      * `Vendor`: firms that sell measurement tools or advice (e.g. DX Core 4), and for now also practitioner blogs and newsletters.
     * If a research source mentions a company, add a new row with the same source number, but add a small letter (e.g., `1a`, `1b`). Enter the company's name in the new row and use the same URL.
 5.  Return to the **"metrics"** sheet.
-    * Add the new **source ID** to **column D** if it's a company or to **column E** if it's a research source.
+    * Add the new **source ID** to **column D** if it's a company or to **column E** if it's a research source or a vendor.
+    * Column D is only for companies that use the metric themselves: it feeds the company filter and the "applied in industry" tag. The source type in the "urls" sheet does not replace this choice; it only sets the group in the framework dropdowns and the row in the metric pop-up.
     * Also, add the new source ID to any other metrics that are mentioned in that source.
 6.  **Save and close** the Excel file.
 

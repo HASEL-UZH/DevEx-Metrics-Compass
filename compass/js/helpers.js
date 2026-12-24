@@ -26,6 +26,34 @@ function frameworkLink(name, label = name) {
         : label;
 }
 
+// Source types in the order their groups appear in the framework dropdowns.
+const SOURCE_TYPE_ORDER = ['Research', 'Company', 'Vendor'];
+
+function getSourceType(name) {
+    const entry = Object.values(SOURCE_URL_MAPPING).find(s => s.ref_name === name);
+    return entry ? (entry.source_type || '') : '';
+}
+
+// Append framework options ({ value, label }) to a <select>, grouped by source type.
+// Frameworks without a known type are added ungrouped at the end.
+function appendGroupedFrameworkOptions(selectEl, options) {
+    const addOptions = (parent, opts) => opts.forEach(opt => {
+        const o = document.createElement('option');
+        o.value = opt.value;
+        o.textContent = opt.label;
+        parent.appendChild(o);
+    });
+    SOURCE_TYPE_ORDER.forEach(type => {
+        const inGroup = options.filter(opt => getSourceType(opt.value) === type);
+        if (inGroup.length === 0) return;
+        const group = document.createElement('optgroup');
+        group.label = type;
+        addOptions(group, inGroup);
+        selectEl.appendChild(group);
+    });
+    addOptions(selectEl, options.filter(opt => !SOURCE_TYPE_ORDER.includes(getSourceType(opt.value))));
+}
+
 let companyDomainMap = null;
 
 function getCompanyDomainMap() {
